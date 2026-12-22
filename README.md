@@ -23,6 +23,8 @@ docs/
 
 **Change text about me** → `docs/data/site.json`.
 
+**Update the resume** → replace `docs/assets/resume.pdf` (keep the filename), then bump the `?v=` tag on `contact.resume` in `site.json` (e.g. `?v=2027-03`) so browsers don't show a cached copy.
+
 **Add a project**
 1. Add an entry to `docs/data/projects.json` with a new `slug`.
 2. Create `docs/data/projects/<slug>.json` (copy an existing one as a template).
